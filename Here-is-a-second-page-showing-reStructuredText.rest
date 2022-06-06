@@ -2,3 +2,5 @@ Note that the choice of mode only affects how thing are written the wiki hangs t
 
 Here is more information on `reStructuredText <http://www.sphinx-doc.org/en/master/usage/restructuredtext/basics.html>`_
 
+Note that you can use **ssh** as well as **https** protocols
+
